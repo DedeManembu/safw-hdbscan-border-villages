@@ -1,0 +1,7 @@
+{
+ "samples": 20,
+ "differing": 6,
+ "clusters": 23,
+ "same_edge_lengths": 23,
+ "max_rel_length_diff": 1.279186619608783e-15
+}
