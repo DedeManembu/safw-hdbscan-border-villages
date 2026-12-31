@@ -27,6 +27,7 @@ Python 3.13.18; `pip install -r requirements.txt`; then, inside `src/`:
     python 05_reliability.py     # must precede 04
     python 04_dbcv.py; python 04b_dbcv_compare.py; python 04c_tree_check.py
     python 06_added_value.py
+    OPEN_CSV=/path/indeks-desa.csv python 09_data_checks.py   # designated regencies; second version of the index
     python 08_summary.py; python 07_figures.py
 
 03 and 03b skip splits that already have a result in `results/nested/`; delete that folder to recompute them.
@@ -37,6 +38,11 @@ Python 3.13.18; `pip install -r requirements.txt`; then, inside `src/`:
 - `figures/` figures of the article and supplement
 - `tools/check_annex.py` compares the compiled file with the annex of the decree
 - `tools/check_doi.py` checks the reference list against Crossref (`references_doi.json`)
+
+`09_data_checks.py` compares the segments with the regencies designated as disadvantaged in Presidential Regulation No. 63 of 2020 and
+with the version of the Village Index on the national open data portal (https://data.go.id/dataset/dataset/indeks-desa3,
+SHA-256 `0e8c49b553fd0ac9d8348fbb237e501f86b8ee90ce8c16909f38018d058b6d34`, not included). These checks do not replace a review by experts
+or field visits.
 
 Base seed: 20261224. Derived seeds are listed in Supplementary Table S22.
 DBCV was compared with three published programs (`src/04d_dbcv_external.py`, `results/04d_dbcv_external.json`). Run that script in a
