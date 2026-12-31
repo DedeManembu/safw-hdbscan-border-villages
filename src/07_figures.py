@@ -5,21 +5,19 @@ BL, OR, GR, GY, RD = "#1F5A8A", "#C8691C", "#3B7D4F", "#7A7F87", "#A23B4A"; COL 
 R = lambda f: json.load(open(RES + "/" + f)); A, D, B = R("01_baseline.json"), R("04_dbcv.json"), R("05_reliability.json"); rng = np.random.default_rng(3)
 def done(f, n): f.savefig(FG + n, bbox_inches="tight", pad_inches=.03); plt.close(f)
 def workflow():
-    f, a = plt.subplots(figsize=(3.35, 4.35)); a.set_xlim(0, 100); a.set_ylim(0, 130); a.axis("off")
-    def box(x, y, w, h, t, s="", fc="#FFFFFF", ec="#6E8CA8", tc="#1B2A38", b=True):
-        a.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0,rounding_size=1.6", fc=fc, ec=ec, lw=.8))
-        n = s.count("\n") + 1 if s else 0
-        a.text(x + w / 2, y + h - 3.6 if s else y + h / 2, t, ha="center", va="center", fontsize=6.6, weight="bold" if b else "normal", color=tc)
-        if s: a.text(x + w / 2, y + (h - 6.2) / 2 + .4, s, ha="center", va="center", fontsize=5.7, color=tc, linespacing=1.25)
+    f, a = plt.subplots(figsize=(3.35, 2.75)); a.set_xlim(0, 100); a.set_ylim(0, 82); a.axis("off")
+    def box(x, y, w, h, t, s="", fc="#FFFFFF", ec="#6E8CA8", tc="#1B2A38"):
+        a.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0,rounding_size=1.4", fc=fc, ec=ec, lw=.8))
+        a.text(x + w / 2, y + h - 2.9, t, ha="center", va="center", fontsize=6.6, weight="bold", color=tc)
+        a.text(x + w / 2, y + (h - 4.6) / 2 + .2, s, ha="center", va="center", fontsize=5.8, color=tc, linespacing=1.3)
     ar = lambda x0, y0, x1, y1: a.annotate("", (x1, y1), (x0, y0), arrowprops=dict(arrowstyle="-|>", lw=.8, color="#51606E", mutation_scale=7, shrinkA=0, shrinkB=0))
-    box(3, 117, 94, 12, "2025 Village Index extract", "2,896 villages · 288 districts · 18 provinces · 6 dimensions", "#E8F0F7")
-    box(3, 101, 94, 12, "Provenance and quality audit", "codes · ranges · total score · repeated profiles · coverage", "#E8F0F7"); ar(50, 117, 50, 113)
-    box(1, 45, 46, 46, "A. Development", "All villages\n\nStandardize on all villages\n\n4 settings × 100 weight vectors\n50 subsamples of villages\n\nFull-data results\n(descriptive; selection optimism)", "#FBF3EA", "#C8691C")
-    box(53, 45, 46, 46, "B. Independent test", "40 splits of 9 + 9 provinces\n\nInner loop: selection provinces\nweights, parameters, or both\n\nOuter loop: unseen provinces\nrefit all schemes\n\nTransfer of weights", "#EAF3EC", "#3B7D4F")
-    ar(40, 101, 26, 91.5); ar(60, 101, 74, 91.5)
-    a.plot([50, 50], [46, 90], ls=(0, (3, 2)), lw=.9, color="#A23B4A"); a.text(50, 94.2, "no information flow", ha="center", fontsize=5.5, color="#A23B4A", style="italic")
-    box(3, 25, 94, 13, "Reliability of the segments", "cluster recovery · noise turnover · DBCV checks · districts", "#E8F0F7"); ar(24, 45, 34, 38.5); ar(76, 45, 66, 38.5)
-    box(3, 7, 94, 13, "Contextual reading", "official status · KPP/PPKP · deficits · expert review (pending)", "#E8F0F7"); ar(50, 25, 50, 20.5); done(f, "fig1_workflow.png")
+    box(3, 71.5, 94, 10, "2025 Village Index extract and quality audit", "2,896 villages · 288 districts · 18 provinces · 6 dimensions", "#E8F0F7")
+    box(1, 32, 46, 32, "A. Development", "All villages\n4 settings × 100 weight vectors\n50 subsamples of villages\nFull-data results\n(descriptive; selection optimism)", "#FBF3EA", "#C8691C")
+    box(53, 32, 46, 32, "B. Independent test", "40 splits of 9 + 9 provinces\nInner loop: selection provinces\n(weights, parameters, or both)\nOuter loop: unseen provinces\n(transfer of the selection)", "#EAF3EC", "#3B7D4F")
+    ar(34, 71.5, 24, 64.4); ar(66, 71.5, 76, 64.4)
+    a.plot([50, 50], [32, 63], ls=(0, (3, 2)), lw=.9, color="#A23B4A"); a.text(50, 65.6, "no information flow", ha="center", fontsize=5.5, color="#A23B4A", style="italic")
+    box(3, 16, 94, 10, "Reliability of the segments", "cluster recovery · noise turnover · DBCV checks · districts", "#E8F0F7"); ar(24, 32, 34, 26.4); ar(76, 32, 66, 26.4)
+    box(3, .5, 94, 10, "Contextual reading", "official status · KPP/PPKP · deficits · data-based checks", "#E8F0F7"); ar(50, 16, 50, 10.9); done(f, "fig1_workflow.png")
 def grid():
     f, a = plt.subplots(figsize=(3.2, 2.15)); g = {(x[0], x[1], x[2]): x for x in D["grid"]}
     for me, c, mk in (("eom", BL, "o"), ("leaf", OR, "s")):
