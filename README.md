@@ -39,4 +39,5 @@ Python 3.13.18; `pip install -r requirements.txt`; then, inside `src/`:
 - `tools/check_doi.py` checks the reference list against Crossref (`references_doi.json`)
 
 Base seed: 20261224. Derived seeds are listed in Supplementary Table S22.
-DBCV has not yet been compared with a published third-party package.
+DBCV was compared with three published programs (`src/04d_dbcv_external.py`, `results/04d_dbcv_external.json`). Run that script in a
+separate environment with `requirements-external.txt`; it needs an older NumPy.

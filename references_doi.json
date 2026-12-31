@@ -25,137 +25,137 @@
   "LS-BMO-HDBSCAN as a hybrid memetic bacterial intelligence framework for efficient data clustering"
  ],
  [
-  9,
+  10,
   "10.1016/j.chemolab.2024.105117",
   "Extended multivariate comparison of 68 cluster validity indices: A review"
  ],
  [
-  10,
+  11,
   "10.1002/sam.70061",
   "Benchmarking of clustering validity measures revisited"
  ],
  [
-  11,
+  12,
   "10.1007/s00357-024-09481-3",
   "Cluster validation based on Fisher’s linear discriminant analysis"
  ],
  [
-  12,
+  13,
   "10.1016/j.patcog.2026.113402",
   "An upper bound on the silhouette evaluation metric for clustering"
  ],
  [
-  13,
+  14,
   "10.1137/1.9781611973440.96",
   "Density-based clustering validation"
  ],
  [
-  14,
+  15,
   "10.7717/peerj-cs.3095",
   "The DBCV index is more informative than DCSI, CDbw, and VIASCKDE indices for unsupervised clustering internal assessment of concave-shaped and density-based clusters"
  ],
  [
-  16,
+  17,
   "10.1002/wics.1575",
   "Stability estimation for unsupervised clustering: A review"
  ],
  [
-  17,
+  18,
   "10.3390/informatics12020038",
   "Clustering with uncertainty: A literature review to address a cross-domain perspective"
  ],
  [
-  18,
+  19,
   "10.1111/ecog.02881",
   "Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure"
  ],
  [
-  19,
+  20,
   "10.1016/j.geosus.2026.100413",
   "Spatial heterogeneity in machine learning-based poverty mapping: Where do models underperform"
  ],
  [
-  20,
+  21,
   "10.1007/s42001-025-00405-8",
   "Evaluating area-level features for proxy means test models: Evidence from rural, semi-urban and urban districts in poverty targeting"
  ],
  [
-  21,
+  22,
   "10.1016/j.ecolind.2025.114387",
   "GeoRRDI: An explainable and multi-source data-driven framework for rural revitalization assessment with spatial heterogeneity consideration"
  ],
  [
-  22,
+  23,
   "10.3390/land15060990",
   "Fine-grained village functional differentiation in rural territorial systems: A few-shot hierarchical graph learning approach"
  ],
  [
-  23,
+  24,
   "10.1016/j.srs.2025.100200",
   "Exploring machine learning trends in poverty mapping: A review and meta-analysis"
  ],
  [
-  24,
+  25,
   "10.3390/rs16060962",
   "County-level poverty evaluation using machine learning, nighttime light, and geospatial data"
  ],
  [
-  25,
+  26,
   "10.1016/j.jag.2022.102694",
   "Village-level poverty identification using machine learning, high-resolution images, and geospatial data"
  ],
  [
-  26,
+  27,
   "10.1038/s41598-024-74150-9",
   "Human bias and CNNs’ superior insights in satellite-based poverty mapping"
  ],
  [
-  27,
+  28,
   "10.1093/pnasnexus/pgaf040",
   "Mapping fine-scale socioeconomic inequality using machine learning and remotely sensed data"
  ],
  [
-  28,
+  29,
   "10.1093/jrsssa/qnae023",
   "Mapping non-monetary poverty at multiple geographical scales"
  ],
  [
-  29,
+  30,
   "10.3390/su152316152",
   "Bridging national policies with practical rural construction and development: Research on a decision support system based on multi-source big data and integrated algorithms"
  ],
  [
-  30,
+  31,
   "10.3390/app152212278",
   "DBSCAN clustering and entropy optimization for geospatial analysis of urban–rural healthcare inequities in Latin America"
  ],
  [
-  31,
+  32,
   "10.1007/s00357-022-09413-z",
   "Understanding the adjusted Rand index and other partition comparison indices based on counting object pairs"
  ],
  [
-  32,
+  33,
   "10.1038/s41467-025-66150-8",
   "Normalized mutual information is a biased measure for classification and community detection"
  ],
  [
-  33,
+  34,
   "10.1016/j.dss.2024.114276",
   "Explainable AI for enhanced decision-making"
  ],
  [
-  34,
+  35,
   "10.1073/pnas.2120025119",
   "Geographic microtargeting of social assistance with high-resolution poverty maps"
  ],
  [
-  35,
+  36,
   "10.1007/s10109-023-00413-0",
   "A structured comparison of causal machine learning methods to assess heterogeneous treatment effects in spatial data"
  ],
  [
-  36,
+  37,
   "10.1002/ffo2.70012",
   "Supporting scenario-based decision-making with multi-objective optimization"
  ]
