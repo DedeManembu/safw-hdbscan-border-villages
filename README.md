@@ -4,12 +4,18 @@ Code, seeds, province splits, and saved results for the article "Limited Geograp
 Stability-Aware Feature Weighting for HDBSCAN: A Nested Province-Disjoint Evaluation on Indonesian Border Villages".
 
 ## Data
-The village file is **not included**, because its distribution needs the permission of the data owner.
-Place it at `data/Data_Desa_2025.csv`, or set the environment variable `VILLAGE_CSV` to its path.
+The village file is **not included**. The scores are published in the annex of Decree No. 343 of 2025 of the Ministry of
+Villages and Development of Disadvantaged Regions, Republic of Indonesia (PDF, 3,453 pages, downloaded on 8 June 2026):
+https://jdih.kemendesa.go.id/web/regulations/read/status-kemajuan-dan-kemandirian-desa-tahun-2025-343-2025
+
+The authors selected all villages in the KPP and PPKP districts listed in BNPP Regulation No. 4 of 2025 (Tables 3.2 and
+3.3) and added the designation. All 2,896 records match the annex (`tools/check_annex.py`).
+
+Place the compiled file at `data/Data_Desa_2025.csv`, or set the environment variable `VILLAGE_CSV` to its path.
 SHA-256: `f1466e2dc2443a8a3a5077a216bdc63961cb18d474c22a15a04bea3ea55dc4a2`
 
 `results/baseline_labels.csv` and `results/village_stability.csv` contain village codes with cluster labels and
-label frequencies, but no scores. Confirm that they may be published before making this package public.
+label frequencies. The labels are statistical results and not an official classification.
 
 ## Run
 Python 3.13.18; `pip install -r requirements.txt`; then, inside `src/`:
@@ -29,6 +35,7 @@ Python 3.13.18; `pip install -r requirements.txt`; then, inside `src/`:
 - `src/core.py` shared routines; `src/dbcv.py` DBCV (Prim, Kruskal; internal or all nodes); `src/dbcv_reference.py` second, separately written DBCV
 - `results/province_splits.json` list of the 40 splits; `results/*.json`, `*.npz`, `nested/` all results
 - `figures/` figures of the article and supplement
+- `tools/check_annex.py` compares the compiled file with the annex of the decree
 - `tools/check_doi.py` checks the reference list against Crossref (`references_doi.json`)
 
 Base seed: 20261224. Derived seeds are listed in Supplementary Table S22.
